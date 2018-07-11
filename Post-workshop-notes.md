@@ -12,7 +12,8 @@ Finding a consistent way to install rasterio across all platforms proved difficu
 ### install `ipykernel` or `jupyter`, whichever ensures that the kernel is added to the user's environment
 assume that users may have more than one kernel, so that our setup works by default on someone with no kernels (i.e. ours is the only installed kernel) and so that ours shows in the kernel selector. Especially when we're giving a workshop with other workshops.
 
-
+### `berlin-districts.geojson` is "invalid" 
+because it is not unprojected WGS84. 
 
 ### Rewrite analysis notebooks to use pysal
 after the next major release, we need to use pysal proper in this teaching material. 

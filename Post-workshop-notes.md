@@ -21,6 +21,12 @@ after the next major release, we need to use pysal proper in this teaching mater
 ### change all instances of language about "neighborhoods" to "residential districts" or "districts" for short
 We tend to use the "neighborhood of an observation" language, and this is confusing when an observation is itself a "neighborhood." This change was made in the regression notebook, but not everwhere, and the shape data is still `berlin-neighborhoods.geojson`. I thought I changed this, but I need to double check git history. 
 
+### Remove aliasing in the imports
+
+some polite ribbing in the lightning talk suggested we stop importing using aliases. 
+
+PySAL devs also might want to revisit the `libpysal.api` stuff, if this is a prevailing sentiment. 
+
 ## esda
 
 ### use diverging color maps on notebook 06 maps
